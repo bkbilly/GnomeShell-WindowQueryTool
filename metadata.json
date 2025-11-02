@@ -1,0 +1,13 @@
+{
+  "uuid": "window-query-tool@bkbilly.github.io",
+  "name": "Window Query Tool",
+  "description": "Exposes focused window title, fullscreen status, and fullscreen window title via D-Bus for external applications.",  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "url": "https://github.com/bkbilly/GnomeShell-WindowQueryTool",
+  "version": 1
+}
